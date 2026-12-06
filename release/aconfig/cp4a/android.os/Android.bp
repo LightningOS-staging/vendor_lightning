@@ -14,8 +14,8 @@
 // limitations under the License.
 
 aconfig_values {
-    name: "aconfig-values-lineage-cp2a-com.android.settings.flags-all",
-    package: "com.android.settings.flags",
+    name: "aconfig-values-lineage-cp4a-android.os-all",
+    package: "android.os",
     srcs: [
         "*.textproto",
     ],
